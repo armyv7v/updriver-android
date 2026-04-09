@@ -1,0 +1,53 @@
+# Gradle
+.gradle/
+build/
+**/build/
+*.gradle.kts.bak
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Local configuration
+local.properties
+
+# Build outputs
+app/build/
+**/bin/
+**/gen/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio
+*.apk
+*.aab
+app/debug/
+app/release/
+
+# Keystore
+*.jks
+*.keystore
+
+# Misc
+*.log
+.gradle
+*.hprof
+
+# Node (if applicable)
+node_modules/
+package-lock.json
+
+# Expo
+.expo/
+.env
+.env.local
